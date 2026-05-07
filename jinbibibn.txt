@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Método do Churrasco Exótico - Jota Albuquerque | #1 BBQ Brazil</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; overflow-x: hidden; }
+        .section { padding: 80px 20px; max-width: 1200px; margin: 0 auto; }
+        .hero { background: linear-gradient(135deg, #8B4513, #D2691E, #FF4500); color: white; text-align: center; padding: 120px 20px; }
+        .hero h1 { font-size: 3.5em; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.4em; margin-bottom: 30px; }
+        .btn { display: inline-block; background: #FF4500; color: white; padding: 18px 40px; font-size: 1.3em; text-decoration: none; border-radius: 50px; transition: all 0.3s; box-shadow: 0 10px 30px rgba(255,69,0,0.4); }
+        .btn:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(255,69,0,0.6); }
+        .about { background: #f8f8f8; }
+        .about img { width: 100%; max-width: 400px; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+        .features { background: white; }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 50px; }
+        .feature { text-align: center; padding: 30px; background: #fff; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .feature:hover { transform: translateY(-10px); }
+        .feature i { font-size: 4em; color: #FF4500; margin-bottom: 20px; }
+        .ebook-preview { background: linear-gradient(135deg, #1e3c72, #2a5298); color: white; text-align: center; }
+        .ebook-mockup { width: 300px; height: 400px; background: #fff; margin: 30px auto; border-radius: 20px; box-shadow: 0 30px 60px rgba(0,0,0,0.3); position: relative; }
+        .price { font-size: 2.5em; color: #FFD700; margin: 20px 0; font-weight: bold; }
+        .urgency { background: #FF4500; color: white; text-align: center; padding: 40px; }
+        .countdown { font-size: 3em; margin: 20px 0; color: #FFD700; }
+        .testimonials { background: #f8f8f8; text-align: center; }
+        .testimonial { max-width: 500px; margin: 0 auto 40px; font-style: italic; font-size: 1.2em; }
+        .guarantee { background: #28a745; color: white; text-align: center; padding: 60px 20px; }
+        footer { background: #333; color: white; text-align: center; padding: 40px 20px; }
+        @media (max-width: 768px) { .hero h1 { font-size: 2.5em; } }
+        .pulse { animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+    </style>
+</head>
+<body>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1><i class="fas fa-fire"></i> O Método do Churrasco Exótico</h1>
+        <p><strong>Jota Albuquerque</strong> - Number One BBQ Grill Master of Brazil<br>
+        <em>Como impressionar qualquer pessoa com técnicas de fogo, sabores do Brasil e especiarias de Zanzibar</em></p>
+        <a href="#comprar" class="btn pulse"><i class="fas fa-shopping-cart"></i> COMPRAR POR R$47 AGORA!</a>
+    </section>
+
+    <!-- SOBRE JOTA -->
+    <section class="section about">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+            <div>
+                <h2>Conheça Jota Albuquerque: O Churrasqueiro dos Famosos</h2>
+                <p>Atendi <strong>Madonna, Lady Gaga, Neymar Jr., Gusttavo Lima</strong> e marcas como Heineken, RedBull, NBA e NFL. Criei o primeiro podcast audiovisual de churrasco do Brasil e assinei o cardápio do One Resort na Tunísia.</p>
+                <p><strong>Hoje sou sócio do Projeto Bahari em Zanzibar</strong> – em parceria com o Governo de Zanzibar!</p>
+            </div>
+            <img src="https://via.placeholder.com/400x500/FF4500/FFFFFF?text=Jota+Albuquerque" alt="Jota Albuquerque">
+        </div>
+    </section>
+
+    <!-- FEATURES / CONTEÚDO DO EBOOK -->
+    <section class="section features">
+        <h2 style="text-align: center; font-size: 2.5em; margin-bottom: 50px;">O que você recebe no Ebook?</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <i class="fas fa-fire"></i>
+                <h3>Guia do Fogo Perfeito</h3>
+                <p>A Estrutura da Cabana, Ponto de Brasa, Zonas de Calor – nunca mais erre!</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-seedling"></i>
+                <h3>Especiarias de Zanzibar</h3>
+                <p>Cardamomo, Pili Pili, Cravo – tabela completa com substitutos no Brasil!</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-drumstick-bite"></i>
+                <h3>Receitas Assinatura</h3>
+                <p>Fraldinha com Rub Exótico, Frango Mishkaki, Lagosta na Brasa + Molhos!</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-briefcase"></i>
+                <h3>Bônus: Empreenda!</h3>
+                <p>Do Personal Grill à Boutique de Carnes – meu modelo de negócio milionário!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EBOOK PREVIEW -->
+    <section class="ebook-preview section">
+        <h2>📖 Veja o Ebook Completo!</h2>
+        <div class="ebook-mockup"></div>
+        <div>
+            <div class="price">NORMAL: R$297</div>
+            <div style="font-size: 1.5em; text-decoration: line-through;">R$297</div>
+            <div class="price">HOJE: <strong>R$47</strong></div>
+            <p><strong>+ Bônus Grátis: Rub Seco Exótico + Vídeo Aula!</strong></p>
+        </div>
+    </section>
+
+    <!-- URGÊNCIA -->
+    <section class="urgency">
+        <h2><i class="fas fa-clock"></i> OFERTA POR TEMPO LIMITADO!</h2>
+        <div class="countdown" id="countdown">00:47:32</div>
+        <p><strong>147/200 Vendidos Hoje!</strong></p>
+        <a href="#comprar" class="btn" style="background: #FFD700; color: #333; font-weight: bold;"><i class="fas fa-bolt"></i> GARANTIR MINHA VAGA!</a>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="testimonials section">
+        <h2 style="font-size: 2.5em; margin-bottom: 50px;">O que dizem os Alunos?</h2>
+        <div class="testimonial">
+            <p>" Fiz a Fraldinha e ficou PERFEITA! Meus amigos acharam que era de restaurante 5 estrelas!"</p>
+            <strong>- Maria S., SP ⭐⭐⭐⭐⭐</strong>
+        </div>
+        <div class="testimonial">
+            <p>"O Rub Exótico mudou meu churrasco pra sempre. Jota é gênio!"</p>
+            <strong>- João K., RJ ⭐⭐⭐⭐⭐</strong>
+        </div>
+    </section>
+
+    <!-- GARANTIA -->
+    <section class="guarantee">
+        <h2><i class="fas fa-shield-alt"></i> Garantia Total de 30 Dias</h2>
+        <p>Se não transformar seus churrascos em OBRAS PRIMA, devolvemos 100% do seu dinheiro. Sem perguntas!</p>
+        <a href="#comprar" class="btn" style="background: white; color: #28a745;">COMPRAR COM SEGURANÇA</a>
+    </section>
+
+    <!-- CALL TO ACTION FINAL -->
+    <section class="hero" id="comprar" style="padding: 80px 20px;">
+        <h1><i class="fas fa-trophy"></i> Number One BBQ Grill Master of Brazil</h1>
+        <p><strong>Projeto Bahari Zanzibar + Método Exótico = SUCESSO GARANTIDO!</strong></p>
+        <a href="https://wa.me/5511999999999?text=Quero%20o%20Método%20por%20R$47!" class="btn" style="font-size: 1.5em; padding: 25px 60px;">
+            <i class="fab fa-whatsapp"></i> COMPRAR POR WHATSAPP R$47!
+        </a>
+        <p style="margin-top: 20px; font-size: 1.2em;">Pagamento via Pix/PagSeguro | Download Imediato</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2024 Jota Albuquerque | O Método do Churrasco Exótico | <a href="#" style="color: #FF4500;">Política de Privacidade</a></p>
+        <p>Projeto Bahari Zanzibar | #1 BBQ Brazil & East Africa</p>
+    </footer>
+
+    <script>
+        // CONTADOR REGRESSIVO
+        function countdown() {
+            let time = 2880; // 48 minutos em segundos
+            const timer = setInterval(() => {
+                let minutes = Math.floor(time / 60);
+                let seconds = time % 60;
+                document.getElementById('countdown').textContent = 
+                    `${minutes.toString().padStart(2,'0')}:${seconds.toString().padStart(2,'0')}`;
+                if (time <= 0) {
+                    clearInterval(timer);
+                    document.getElementById('countdown').textContent = 'OFERTA ENCERROU!';
+                }
+                time--;
+            }, 1000);
+        }
+        countdown();
+
+        // SMOOTH SCROLL
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
